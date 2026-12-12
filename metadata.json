@@ -1,0 +1,6 @@
+{
+  "name": "MURAKATA QUEST — Petualangan Bumi Murakata",
+  "description": "Game edukasi petualangan 3D interaktif bertema Bumi Murakata (Kabupaten Hulu Sungai Tengah, Kalimantan Selatan) dengan Hub World, Meratus Adventure, literasi, numerasi, berpikir kritis, dan sistem inventaris sumber daya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
